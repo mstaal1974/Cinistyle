@@ -1,0 +1,6 @@
+{
+  "name": "CineStyle AI",
+  "description": "An AI-powered video generator that maintains a consistent visual style across generated scenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
